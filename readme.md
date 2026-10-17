@@ -21,3 +21,5 @@ Con el servidor en ejecución, podés acceder a los siguientes endpoints:
 API: http://127.0.0.1:8000
 
 Documentación interactiva (Swagger UI): http://127.0.0.1:8000/docs
+
+Nota: los pasos son los mismos para ambas partes del TP
