@@ -1,0 +1,1 @@
+Correr python -m pip install fastapi uvicorn y python -m uvicorn main:app --reload
