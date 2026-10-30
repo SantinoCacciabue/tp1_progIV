@@ -1,8 +1,8 @@
-🚀 Instalación y ejecución
+Instalación y ejecución
 
 1. Instalar dependencias
 
-Ejecutá el siguiente comando en la terminal para instalar FastAPI y Uvicorn:
+Ejecutar el siguiente comando en la terminal para instalar FastAPI y Uvicorn:
 
 python -m pip install fastapi uvicorn
 
